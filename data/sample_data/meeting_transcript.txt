@@ -1,0 +1,8 @@
+Northstar delivery weekly — 2026-06-19
+
+Maya Chen: The API contract is still awaiting approval from the platform team.
+Daniel Kim: The integration test window could slip if approval is not received by June 30. Owner: Daniel Kim.
+Priya Shah: I will send the updated accessibility test plan by 2026-06-26.
+Maya Chen: Decision: We will keep the phased 10% rollout and review support readiness before expanding.
+Alex Morgan: The account API test environment is available for the integration team.
+Maya Chen: Please confirm who owns business sign-off; this is not yet assigned.
